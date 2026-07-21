@@ -1,0 +1,37 @@
+[
+  {
+    "id": "margherita",
+    "name": "Margherita",
+    "description": "Sauce tomate, mozzarella fior di latte, basilic frais, filet d'huile d'olive extra-vierge.",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "royale",
+    "name": "Royale",
+    "description": "Sauce tomate, jambon supérieur, champignons de Paris frais, mozzarella fior di latte, origan.",
+    "price": 4000,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "pizzy",
+    "name": "Pizzy",
+    "description": "Sauce tomate, pepperoni de boeuf, mozzarella fior di latte, origan, piments doux séchés.",
+    "price": 4500,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "four_cheese",
+    "name": "Pizza 4 Fromages",
+    "description": "Mélange onctueux de mozzarella fior di latte, fromage de chèvre, gorgonzola AOP et emmental.",
+    "price": 5000,
+    "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "special_house",
+    "name": "Pizza Spéciale Maison",
+    "description": "Sauce tomate maison, viande hachée assaisonnée, poivrons marinés, oignons confits, œuf, crème d'ail.",
+    "price": 6000,
+    "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=600&q=80"
+  }
+]

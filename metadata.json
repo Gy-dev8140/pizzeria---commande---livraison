@@ -1,0 +1,6 @@
+{
+  "name": "Pizzeria - Commande & Livraison",
+  "description": "Application de commande de pizzas au feu de bois à Lomé Segbé (Togo) avec envoi direct de la commande par WhatsApp.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
